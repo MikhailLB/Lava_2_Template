@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Magma Trails: only the local progress (shared_preferences) is backed up. -->
+<full-backup-content>
+    <include domain="sharedpref" path="."/>
+</full-backup-content>

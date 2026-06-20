@@ -1,11 +1,11 @@
 {
-    "name": "lava_safe_islands",
-    "short_name": "lava_safe_islands",
+    "name": "Magma Trails",
+    "short_name": "Magma Trails",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#1A0703",
+    "theme_color": "#FF6A1A",
+    "description": "Magma Trails — bridge every island from the flag to the totem without crossing the lava.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

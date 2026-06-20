@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Magma Trails: HTTPS-only. We only ever load our Privacy Policy / Support
+     pages, both of which are HTTPS, so cleartext is fully disabled. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>

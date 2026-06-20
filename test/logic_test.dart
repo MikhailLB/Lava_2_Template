@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:lava_safe_islands/data/progress_store.dart';
-import 'package:lava_safe_islands/game/puzzle_controller.dart';
-import 'package:lava_safe_islands/models/level.dart';
+import 'package:magma_trails/data/progress_store.dart';
+import 'package:magma_trails/game/puzzle_controller.dart';
+import 'package:magma_trails/models/level.dart';
 
 void main() {
   test('generated levels are valid and solvable', () {

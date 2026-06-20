@@ -2,11 +2,11 @@ import 'dart:io';
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:lava_safe_islands/game/board_layout.dart';
-import 'package:lava_safe_islands/game/board_painter.dart';
-import 'package:lava_safe_islands/game/sprite_bank.dart';
-import 'package:lava_safe_islands/models/level.dart';
-import 'package:lava_safe_islands/theme.dart';
+import 'package:magma_trails/game/board_layout.dart';
+import 'package:magma_trails/game/board_painter.dart';
+import 'package:magma_trails/game/sprite_bank.dart';
+import 'package:magma_trails/models/level.dart';
+import 'package:magma_trails/theme.dart';
 
 Future<void> _dump(String name, Level level, List<Pos> path,
     {bool solved = false}) async {
